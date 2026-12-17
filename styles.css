@@ -162,7 +162,8 @@ h2 { font-size: clamp(28px, 7vw, 40px); margin-bottom: 8px; }
 .partner-list .logo-round { height: 68px; }
 .partner-list .logo-stacked { height: 64px; }
 .partner-list .logo-wide-lg { height: 58px; }
-.partner-list .partner-lockup { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.partner-list .logo-wide-md { height: 34px; }
+.partner-list .partner-lockup { gap: 10px; }
 .partner-list .logo-mark { height: 34px; max-width: none; }
 .partner-lockup span {
   font-weight: 800; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase;
@@ -176,11 +177,14 @@ h2 { font-size: clamp(28px, 7vw, 40px); margin-bottom: 8px; }
 }
 .partner-list li {
   flex: 0 1 calc(50% - 5px);
-  display: grid; place-items: center; min-height: 104px; padding: 16px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 12px;
   border: 1px solid var(--border); border-radius: 16px; background: var(--surface);
-  font-family: var(--font-display); font-weight: 600; font-size: 18px; line-height: 1.2;
-  color: var(--primary2);
 }
+/* Fixed-height logo box so names line up across a row whatever the logo's shape. */
+.partner-logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 72px; margin-bottom: 8px; }
+.partner-name { font-family: var(--font-display); font-weight: 600; font-size: 15px; line-height: 1.25; color: var(--primary2); }
+.partner-sector { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.partner-note { font-size: 12px; line-height: 1.3; color: var(--primary4); }
 
 /* Footer */
 .footer {
@@ -217,6 +221,7 @@ h2 { font-size: clamp(28px, 7vw, 40px); margin-bottom: 8px; }
 
 @media (min-width: 1000px) {
   .gallery { grid-template-columns: repeat(4, 1fr); }
+  .partner-list li { flex-basis: calc(25% - 7.5px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
