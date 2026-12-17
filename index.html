@@ -85,8 +85,8 @@
     <!-- Gallery -->
     <section class="section" id="gallery" aria-labelledby="gallery-title">
       <p class="eyebrow">Gallery</p>
-      <h2 id="gallery-title">Projects we've delivered</h2>
-      <p class="sub">Energy storage and power projects we have delivered with our partners. Tap a photo to enlarge.</p>
+      <h2 id="gallery-title">Our projects</h2>
+      <p class="sub">Solar and battery storage projects we have delivered with our partners, plus one in the pipeline. Tap a project to see its photos and details.</p>
       <div class="gallery" id="gallery-grid"></div>
     </section>
 
@@ -142,10 +142,18 @@
     <a href="https://www.pceenergies.com">pceenergies.com</a>
   </footer>
 
-  <dialog class="lightbox" id="lightbox" aria-label="Project photo">
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
     <button type="button" class="lightbox-close" aria-label="Close">×</button>
-    <img alt="">
-    <p class="lightbox-caption"></p>
+    <div class="lightbox-stage">
+      <img alt="">
+      <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo">‹</button>
+      <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo">›</button>
+    </div>
+    <p class="lightbox-count"></p>
+    <div class="lightbox-info">
+      <h3 class="lightbox-title" id="lightbox-title"></h3>
+      <dl class="lightbox-specs"></dl>
+    </div>
   </dialog>
 
   <script src="app.js"></script>
